@@ -32,7 +32,7 @@ on giving a great colloquium talk.
 | November 11 | [Gabriel Corrigan (Glasgow)](<$link.ref("Gabriel Corrigan")>) |
 | November 18 | [Kristen Hendricks (Rutgers New Brunswick)](<$link.ref("Kristen Hendricks")>) |
 | November 25 | *No Colloquium* |
-| December 2 | Nate Fisher (Swarthmore) |
+| December 2 | [Nate Fisher (Swarthmore)](<$link.ref("Nate Fisher")>) |
 | December 9 | [Hannah Hoganson (UMD)](<$link.ref("Hannah Hoganson")>) |
 
 # Abstracts
@@ -124,7 +124,7 @@ on giving a great colloquium talk.
 ## Kristen Hendricks [](<$section.id("Kristen Hendricks")>)
 
 ### Title: Symmetries of Knots and Khovanov's Homology
-># [**Abstract**]($block.collapsible(true))
+># [**Abstract**]($block.collapsible(false))
 > A knot is an embedding of a circle into the three-sphere.
 > Knots are quite concrete and tractable objects,
 > but they have deep connections to three- and four-dimensional geometry,
@@ -140,6 +140,21 @@ on giving a great colloquium talk.
 > from Khovanov homology in its original form.
 > We discuss various ways one might upgrade such a theory geometrically
 > to better understand its behavior in the presence of symmetry.
+
+## Nate Fisher [](<$section.id("Nate Fisher")>)
+
+### Title: A metric boundary theory for Carnot groups
+># [**Abstract**]($block.collapsebile(true))
+> In this talk, I will motivate the use of horofunction boundaries to study nilpotent groups.
+> In particular, for Carnot groups,
+> i.e., stratified nilpotent Lie groups equipped with left-invariant homogeneous metrics,
+> all horofunctions can be thought of as generalized directional derivatives.
+> We will introduce nilpotent geometry by considering the 3-dimensional Heisenberg group,
+> and we will discuss two different families of Carnot groups
+> which generalize the Heisenberg geometry in different ways.
+> In doing so, we will find that filiform Lie groups of dimension greater than or equal to 8
+> provide the first-known examples of Carnot groups whose horofunction boundaries are not full-dimension,
+> i.e., of dimension one less than the dimension of the group.
 
 ## Hannah Hoganson [](<$section.id("Hannah Hoganson")>)
 
