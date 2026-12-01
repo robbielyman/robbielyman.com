@@ -32,7 +32,7 @@ on giving a great colloquium talk.
 | November 11 | [Gabriel Corrigan (Glasgow)](<$link.ref("Gabriel Corrigan")>) |
 | November 18 | [Kristen Hendricks (Rutgers New Brunswick)](<$link.ref("Kristen Hendricks")>) |
 | November 25 | *No Colloquium* |
-| December 2 | [Nate Fisher (Swarthmore)](<$link.ref("Nate Fisher")>) |
+| *Postponed to Spring* |  [Nate Fisher (Swarthmore)](<$link.ref("Nate Fisher")>) |
 | December 9 | [Hannah Hoganson (UMD)](<$link.ref("Hannah Hoganson")>) |
 
 # Abstracts
@@ -144,7 +144,7 @@ on giving a great colloquium talk.
 ## Nate Fisher [](<$section.id("Nate Fisher")>)
 
 ### Title: A metric boundary theory for Carnot groups
-># [**Abstract**]($block.collapsebile(true))
+># [**Abstract**]($block.collapsible(false))
 > In this talk, I will motivate the use of horofunction boundaries to study nilpotent groups.
 > In particular, for Carnot groups,
 > i.e., stratified nilpotent Lie groups equipped with left-invariant homogeneous metrics,
